@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Affiliate Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #007bff;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            padding: 8px 12px;
+        }
+
+        nav a:hover {
+            background-color: #555;
+            border-radius: 4px;
+        }
+
+        section {
+            padding: 30px 15px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .button {
+            background-color: #28a745;
+            color: #fff;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .button:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Affiliate Store</h1>
+    <p>Best Deals from Amazon, Flipkart & Myntra</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Home</h2>
+    <p>Yahan se aap trusted platforms par shopping karke best deals pa sakte ho.</p>
+
+    <div class="buttons">
+        <a href="https://www.amazon.in/?tag=YOUR-AMAZON-ID" class="button" target="_blank">Shop on Amazon</a>
+        <a href="https://www.flipkart.com/?affid=YOUR-FLIPKART-ID" class="button" target="_blank">Shop on Flipkart</a>
+        <a href="https://www.myntra.com/?utm_source=affiliate&utm_medium=YOUR-MYNTRA-ID" class="button" target="_blank">Shop on Myntra</a>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Popular Categories</h2>
+
+    <div class="buttons">
+        <a href="https://www.amazon.in/s?k=mobile&tag=YOUR-AMAZON-ID" class="button" target="_blank">Mobiles</a>
+        <a href="https://www.flipkart.com/search?q=shoes&affid=YOUR-FLIPKART-ID" class="button" target="_blank">Shoes</a>
+        <a href="https://www.myntra.com/men-clothing" class="button" target="_blank">Clothing</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: support@yourwebsite.com</p>
+</section>
+
+<footer>
+    <p>© 2026 My Affiliate Website</p>
+    <p style="font-size:14px;">
+        Disclosure: This website contains affiliate links. We may earn a commission at no extra cost to you.
+    </p>
+</footer>
+
+</body>
+</html>
